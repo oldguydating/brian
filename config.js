@@ -5,7 +5,7 @@ window.CARD_CONFIG = {
 
   avatar: {
     type: "image",
-    imageUrl: "./avatar.webp",
+    imageUrl: "./avatar.png",
     text: ""
   },
 
